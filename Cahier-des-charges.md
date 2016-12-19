@@ -1,23 +1,23 @@
-# Contexte
+## Contexte
 
 Le but du projet, dans le cours de développement informatique orienté application, consiste à créer un programme via le langage informatique Java. Dans le cas présent, le projet sera un jeu d’échec.
 
-# Objectif
+## Objectif
 
 Coder un jeu d’échec pouvant être manipuler via l'interface graphique et via l'interface console.
 
-# Besoin
+## Besoin
 
 Pour notre projet, nous aurons besoin d'un Environnement de Développement Interactif (IDE). Celui utilisé sera Ecplise( car celui utilisé en cours)
 Il nous permettra de rédiger et tester notre code, d'y ajouter une interface console et graphique.
 
-# Exigence
+## Exigence
 
 Contrôler l’événementiel du jeu (début, actions mettant fin a une partie, déplacements interdits).
 Limiter les déplacement dans l'espace.
 Eviter "l'auto-élimination" (manger une de ses pièces).
 
-# Initialisation du programme
+## Initialisation du programme
 
 Création de l'échiquier et des pièces. 
 Chaque pièce est identifiée par sa position et son Id

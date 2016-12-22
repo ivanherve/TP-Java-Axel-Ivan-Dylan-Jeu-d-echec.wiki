@@ -22,3 +22,11 @@ Eviter "l'auto-élimination" (manger une de ses pièces).
 Création de l'échiquier et des pièces. 
 Chaque pièce est identifiée par sa position et son Id
 Vérifications de la validité des déplacements
+
+## Sources
+
+Nous nous sommes beaucoup documenté de nombreux sites Internet pour trouver des astuces et des explications à des méthodes qui ne fonctionnaient pas et d'autres que le programme Eclipse nous proposait.
+Les sites principaux sont : 
+ - OpenClassroom
+ - Stackoverflow
+ - YouTube

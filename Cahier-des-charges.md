@@ -30,3 +30,23 @@ Les sites principaux sont :
  - OpenClassroom
  - Stackoverflow
  - YouTube
+
+## Déroulement
+
+Nous avons respecté l'architecture mvc comme demandé
+Nous avons utilisé les librairies java.AWT.Graphics pour construire un échiquier
+
+##MVC
+package jeu_echec
+###Modèle 
+Les classes utilisé sont celles créées au par avant (portant le nom des pièces).
+Ces classes comportent la définition des pièces, ainsi que que leur fonction de déplacement
+
+###Vue
+Nous y avons crée la fenêtre de jeu, dans laquelle se trouve le bouton d'initialisation (qui va lancer la partie)
+Nous avons placer les pièces sur l echiquier, malheureusement une erreur type 
+
+###Controler
+Nous y avons crée la méthode d'initialisation du jeu
+Cette méthode crée la fenetre de jeu, contenant le bouton Start
+
